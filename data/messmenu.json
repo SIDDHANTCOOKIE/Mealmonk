@@ -1,0 +1,330 @@
+{
+  "monday": {
+    "breakfast": [
+      {"name": "Bread", "calories": 266, "protein": 7.64, "carbs": 50.61, "fat": 3.29},
+      {"name": "Butter", "calories": 717, "protein": 0.85, "carbs": 0.06, "fat": 81},
+      {"name": "Jam", "calories": 278, "protein": 0.56, "carbs": 66.63, "fat": 0.14},
+      {"name": "Idli", "calories": 58, "protein": 2, "carbs": 12, "fat": 0.4},
+      {"name": "Sambar", "calories": 100, "protein": 4, "carbs": 12, "fat": 3},
+      {"name": "Special Chutney", "calories": 149, "protein": 1.33, "carbs": 36.85, "fat": 0.29},
+      {"name": "Poori", "calories": 296, "protein": 7.54, "carbs": 46.73, "fat": 9.43},
+      {"name": "Aloo Dal Masala", "calories": 317.5, "protein": 6.3, "carbs": 47.6, "fat": 12.7},
+      {"name": "Tea / Coffee / Milk", "calories": 30, "protein": 1, "carbs": 5, "fat": 1},
+      {"name": "Boiled Egg", "calories": 155, "protein": 13, "carbs": 1.1, "fat": 10.6},
+      {"name": "Banana", "calories": 89, "protein": 1.1, "carbs": 22.8, "fat": 0.3}
+    ],
+    "lunch": [
+      {"name": "Chappathi", "calories": 264, "protein": 8, "carbs": 44, "fat": 3.6},
+      {"name": "Chapp Kaas", "calories": 50, "protein": 2, "carbs": 1, "fat": 4},
+      {"name": "Jeera Pulao", "calories": 200, "protein": 4, "carbs": 40, "fat": 4},
+      {"name": "Steamed Rice", "calories": 130, "protein": 2, "carbs": 28, "fat": 0.5},
+      {"name": "Masala Sambar", "calories": 90, "protein": 3, "carbs": 12, "fat": 2},
+      {"name": "Bagara Dal", "calories": 90, "protein": 5, "carbs": 12, "fat": 3},
+      {"name": "Mix Veg Usili", "calories": 100, "protein": 5, "carbs": 10, "fat": 4},
+      {"name": "Lemon Rasam", "calories": 20, "protein": 0.5, "carbs": 3, "fat": 0},
+      {"name": "Pickle", "calories": 15, "protein": 0, "carbs": 2, "fat": 1},
+      {"name": "Butter Milk", "calories": 40, "protein": 2, "carbs": 3, "fat": 2},
+      {"name": "Fryums", "calories": 50, "protein": 1, "carbs": 8, "fat": 2}
+    ],
+    "snacks": [
+      {"name": "Pav Bhaji", "calories": 250, "protein": 6, "carbs": 35, "fat": 10},
+      {"name": "Tea / Coffee", "calories": 30, "protein": 1, "carbs": 5, "fat": 1}
+    ],
+    "dinner": [
+      {"name": "Punjabi Paratha", "calories": 200, "protein": 4, "carbs": 25, "fat": 10},
+      {"name": "Rajma Makkan Wala", "calories": 180, "protein": 8, "carbs": 25, "fat": 5},
+      {"name": "Dosa", "calories": 120, "protein": 3, "carbs": 20, "fat": 3},
+      {"name": "Idly Podi", "calories": 40, "protein": 1, "carbs": 8, "fat": 1},
+      {"name": "Oil", "calories": 884, "protein": 0, "carbs": 0, "fat": 100},
+      {"name": "Special Chutney", "calories": 149, "protein": 1.33, "carbs": 36.85, "fat": 0.29},
+      {"name": "Steamed Rice", "calories": 130, "protein": 2, "carbs": 28, "fat": 0.5},
+      {"name": "Vegetable Dal", "calories": 90, "protein": 5, "carbs": 12, "fat": 3},
+      {"name": "Rasam", "calories": 20, "protein": 0.5, "carbs": 3, "fat": 0},
+      {"name": "Pickle", "calories": 15, "protein": 0, "carbs": 2, "fat": 1},
+      {"name": "Fryums", "calories": 50, "protein": 1, "carbs": 8, "fat": 2},
+      {"name": "Veg Salad", "calories": 40, "protein": 2, "carbs": 5, "fat": 0.5},
+      {"name": "Mutton Gravy", "calories": 250, "protein": 20, "carbs": 5, "fat": 18}
+    ]
+  },
+  "tuesday": {
+    "breakfast": [
+      {"name": "Bread", "calories": 265, "protein": 8, "carbs": 49, "fat": 3.2},
+      {"name": "Butter", "calories": 717, "protein": 0.85, "carbs": 0.06, "fat": 81},
+      {"name": "Jam", "calories": 278, "protein": 0.56, "carbs": 66.63, "fat": 0.14},
+      {"name": "Ghee Pongal", "calories": 161, "protein": 3, "carbs": 30, "fat": 6.5},
+      {"name": "Vadai", "calories": 103, "protein": 3, "carbs": 15, "fat": 3.5},
+      {"name": "Veg Koshthu", "calories": 150, "protein": 4, "carbs": 25, "fat": 5},
+      {"name": "Coconut Chutney", "calories": 44, "protein": 0.5, "carbs": 6, "fat": 2.5},
+      {"name": "Poha", "calories": 143, "protein": 2.5, "carbs": 30, "fat": 3.5},
+      {"name": "Mint Chutney", "calories": 50, "protein": 1, "carbs": 12, "fat": 0.5},
+      {"name": "Tea/Coffee/Milk", "calories": 30, "protein": 1, "carbs": 5, "fat": 1},
+      {"name": "Masala Omelette", "calories": 132, "protein": 8, "carbs": 2, "fat": 9}
+    ],
+    "lunch": [
+      {"name": "Sweet", "calories": 250, "protein": 3, "carbs": 60, "fat": 5},
+      {"name": "Poori", "calories": 296, "protein": 7.54, "carbs": 46.73, "fat": 9.43},
+      {"name": "Mattar Ghughni", "calories": 150, "protein": 6, "carbs": 25, "fat": 5},
+      {"name": "Variety Rice", "calories": 200, "protein": 4, "carbs": 40, "fat": 4},
+      {"name": "Steamed Rice", "calories": 130, "protein": 2, "carbs": 28, "fat": 0.5},
+      {"name": "Sambar", "calories": 90, "protein": 3, "carbs": 12, "fat": 2},
+      {"name": "Dal Lasooni", "calories": 120, "protein": 6, "carbs": 18, "fat": 3},
+      {"name": "Tomato Rasam", "calories": 20, "protein": 0.5, "carbs": 3, "fat": 0},
+      {"name": "Gobi-65/Bhindi Jaipuri", "calories": 180, "protein": 5, "carbs": 15, "fat": 10},
+      {"name": "Fryums", "calories": 50, "protein": 1, "carbs": 8, "fat": 2},
+      {"name": "Butter Milk", "calories": 40, "protein": 2, "carbs": 3, "fat": 2},
+      {"name": "Pidile", "calories": 250, "protein": 6, "carbs": 50, "fat": 5}
+    ],
+    "snacks": [
+      {"name": "Boiled Peanut/Black Channe Sundel", "calories": 133, "protein": 6, "carbs": 15, "fat": 7.5},
+      {"name": "Tea/Coffee", "calories": 30, "protein": 1, "carbs": 5, "fat": 1}
+    ],
+    "dinner": [
+      {"name": "Chapathi", "calories": 264, "protein": 8, "carbs": 44, "fat": 3.6},
+      {"name": "Mix Veg Khurma", "calories": 100, "protein": 3, "carbs": 20, "fat": 5},
+      {"name": "Fried Rice/Noodles/Manchurian Dry/Crispy Vegetable", "calories": 150, "protein": 4, "carbs": 30, "fat": 7},
+      {"name": "Steamed Rice", "calories": 130, "protein": 2, "carbs": 28, "fat": 0.5},
+      {"name": "Rasam", "calories": 20, "protein": 0.5, "carbs": 3, "fat": 0},
+      {"name": "Dal Fry", "calories": 120, "protein": 6, "carbs": 18, "fat": 3},
+      {"name": "Picide", "calories": 250, "protein": 8, "carbs": 50, "fat": 10},
+      {"name": "Fryums", "calories": 50, "protein": 1, "carbs": 8, "fat": 2},
+      {"name": "Veg Salad", "calories": 40, "protein": 2, "carbs": 5, "fat": 0.5},
+      {"name": "Mak", "calories": 500, "protein": 20, "carbs": 100, "fat": 10},
+      {"name": "Special Fruits", "calories": 60, "protein": 1, "carbs": 15, "fat": 0.5},
+      {"name": "Chicken Gravy", "calories": 250, "protein": 20, "carbs": 5, "fat": 18}
+    ]
+  },
+  "wednesday": {
+    "breakfast": [
+      {"name": "Bread", "calories": 266, "protein": 7.64, "carbs": 50.61, "fat": 3.29},
+      {"name": "Butter", "calories": 717, "protein": 0.85, "carbs": 0.06, "fat": 81},
+      {"name": "Jam", "calories": 278, "protein": 0.56, "carbs": 66.63, "fat": 0.14},
+      {"name": "Dosa", "calories": 120, "protein": 3, "carbs": 20, "fat": 3},
+      {"name": "Idly Podi", "calories": 40, "protein": 1, "carbs": 8, "fat": 1},
+      {"name": "Arachivitta Sambar", "calories": 90, "protein": 2, "carbs": 12, "fat": 1},
+      {"name": "Chutney", "calories": 44, "protein": 0.5, "carbs": 6, "fat": 2.5},
+      {"name": "Chappathi", "calories": 264, "protein": 8, "carbs": 44, "fat": 3.6},
+      {"name": "Aloo Rajma Masala", "calories": 317.5, "protein": 6.3, "carbs": 47.6, "fat": 12.7},
+      {"name": "Tea/Coffee/Milk", "calories": 30, "protein": 1, "carbs": 5, "fat": 1},
+      {"name": "Banana", "calories": 89, "protein": 1.1, "carbs": 22.8, "fat": 0.3}
+    ],
+    "lunch": [
+      {"name": "Butter Roti", "calories": 300, "protein": 6, "carbs": 40, "fat": 10},
+      {"name": "Aloo Palak", "calories": 150, "protein": 4, "carbs": 20, "fat": 6},
+      {"name": "Peas Pulao", "calories": 200, "protein": 6, "carbs": 35, "fat": 5},
+      {"name": "Dal Makhni", "calories": 150, "protein": 7, "carbs": 20, "fat": 6},
+      {"name": "Kadai Vegetable", "calories": 120, "protein": 4, "carbs": 18, "fat": 5},
+      {"name": "Steamed Rice", "calories": 130, "protein": 2, "carbs": 28, "fat": 0.5},
+      {"name": "Drumstick Brinjal Sambar", "calories": 90, "protein": 2, "carbs": 12, "fat": 1},
+      {"name": "Garlic Rasam", "calories": 20, "protein": 0.5, "carbs": 3, "fat": 0},
+      {"name": "Pickle", "calories": 15, "protein": 0, "carbs": 2, "fat": 1},
+      {"name": "Fryums", "calories": 50, "protein": 1, "carbs": 8, "fat": 2},
+      {"name": "Butter Milk", "calories": 40, "protein": 2, "carbs": 3, "fat": 2}
+    ],
+    "snacks": [
+      {"name": "Veg Puff/Sweet Bun", "calories": 200, "protein": 4, "carbs": 30, "fat": 8},
+      {"name": "Juice/Tea/Coffee", "calories": 50, "protein": 0.5, "carbs": 12, "fat": 0.2}
+    ],
+    "dinner": [
+      {"name": "Chappathi", "calories": 264, "protein": 8, "carbs": 44, "fat": 3.6},
+      {"name": "Steamed Rice", "calories": 130, "protein": 2, "carbs": 28, "fat": 0.5},
+      {"name": "Dal Tadka", "calories": 120, "protein": 6, "carbs": 18, "fat": 3},
+      {"name": "Chicken Masala / Paneer Butter Masala", "calories": 250, "protein": 20, "carbs": 5, "fat": 18},
+      {"name": "Rasam", "calories": 20, "protein": 0.5, "carbs": 3, "fat": 0},
+      {"name": "Pickle", "calories": 15, "protein": 0, "carbs": 2, "fat": 1},
+      {"name": "Fryums", "calories": 50, "protein": 1, "carbs": 8, "fat": 2},
+      {"name": "Veg Salad", "calories": 40, "protein": 2, "carbs": 5, "fat": 0.5},
+      {"name": "Milk", "calories": 42, "protein": 3.4, "carbs": 5, "fat": 1},
+      {"name": "Chicken Gravy", "calories": 250, "protein": 20, "carbs": 5, "fat": 18}
+    ]
+  },
+  "thursday": {
+    "breakfast": [
+      {"name": "Bread", "calories": 266, "protein": 7.64, "carbs": 50.61, "fat": 3.29},
+      {"name": "Butter", "calories": 717, "protein": 0.85, "carbs": 0.06, "fat": 81},
+      {"name": "Jam", "calories": 278, "protein": 0.56, "carbs": 66.63, "fat": 0.14},
+      {"name": "Chappathi", "calories": 264, "protein": 8, "carbs": 44, "fat": 3.6},
+      {"name": "Aloo Meal Maker Kasa", "calories": 317.5, "protein": 6.3, "carbs": 47.6, "fat": 12.7},
+      {"name": "Veg Samiya Kichadi", "calories": 150, "protein": 5, "carbs": 25, "fat": 4},
+      {"name": "Coconut Chutney", "calories": 44, "protein": 0.5, "carbs": 6, "fat": 2.5},
+      {"name": "Boiled Egg", "calories": 155, "protein": 13, "carbs": 1.1, "fat": 10.6},
+      {"name": "Tea / Coffee / Milk", "calories": 30, "protein": 1, "carbs": 5, "fat": 1}
+    ],
+    "lunch": [
+      {"name": "Luchi", "calories": 350, "protein": 6, "carbs": 45, "fat": 15},
+      {"name": "Kashmiri Dum Aloo", "calories": 180, "protein": 4, "carbs": 20, "fat": 8},
+      {"name": "Onion Pulao", "calories": 200, "protein": 4, "carbs": 40, "fat": 4},
+      {"name": "Steamed Rice", "calories": 130, "protein": 2, "carbs": 28, "fat": 0.5},
+      {"name": "Mysore Dal Fry", "calories": 120, "protein": 6, "carbs": 18, "fat": 3},
+      {"name": "Kadi Pakoda", "calories": 180, "protein": 5, "carbs": 15, "fat": 10},
+      {"name": "Pepper Rasam", "calories": 20, "protein": 0.5, "carbs": 3, "fat": 0},
+      {"name": "Poriyal", "calories": 100, "protein": 3, "carbs": 10, "fat": 5},
+      {"name": "Pickle", "calories": 15, "protein": 0, "carbs": 2, "fat": 1},
+      {"name": "Fryums", "calories": 50, "protein": 1, "carbs": 8, "fat": 2},
+      {"name": "Butter Milk", "calories": 40, "protein": 2, "carbs": 3, "fat": 2}
+    ],
+    "snacks": [
+      {"name": "Pani Poori / Chunda Nasta", "calories": 200, "protein": 4, "carbs": 30, "fat": 8},
+      {"name": "Tea / Coffee", "calories": 30, "protein": 1, "carbs": 5, "fat": 1}
+    ],
+    "dinner": [
+      {"name": "Ghee Pulao / Kaji Pulao (Basmati Rice)", "calories": 250, "protein": 5, "carbs": 45, "fat": 8},
+      {"name": "Chappathi", "calories": 264, "protein": 8, "carbs": 44, "fat": 3.6},
+      {"name": "Muttar Paneer", "calories": 200, "protein": 10, "carbs": 15, "fat": 12},
+      {"name": "Steamed Rice", "calories": 130, "protein": 2, "carbs": 28, "fat": 0.5},
+      {"name": "Dal Tadka", "calories": 120, "protein": 6, "carbs": 18, "fat": 3},
+      {"name": "Rasam", "calories": 20, "protein": 0.5, "carbs": 3, "fat": 0},
+      {"name": "Aloo Pasmat Masala", "calories": 180, "protein": 4, "carbs": 20, "fat": 8},
+      {"name": "Fryums", "calories": 50, "protein": 1, "carbs": 8, "fat": 2},
+      {"name": "Pickle", "calories": 15, "protein": 0, "carbs": 2, "fat": 1},
+      {"name": "Veg Salad", "calories": 40, "protein": 2, "carbs": 5, "fat": 0.5},
+      {"name": "Milk", "calories": 42, "protein": 3.4, "carbs": 5, "fat": 1},
+      {"name": "Ice Cream", "calories": 207, "protein": 4, "carbs": 24, "fat": 11},
+      {"name": "Mutton Gravy", "calories": 250, "protein": 20, "carbs": 5, "fat": 18}
+    ]
+  },
+  "friday": {
+    "breakfast": [
+      {"name": "Bread", "calories": 266, "protein": 7.64, "carbs": 50.61, "fat": 3.29},
+      {"name": "Butter", "calories": 717, "protein": 0.85, "carbs": 0.06, "fat": 81},
+      {"name": "Jam", "calories": 278, "protein": 0.56, "carbs": 66.63, "fat": 0.14},
+      {"name": "Podi Dosa", "calories": 120, "protein": 3, "carbs": 20, "fat": 3},
+      {"name": "Idly Podi", "calories": 40, "protein": 1, "carbs": 8, "fat": 1},
+      {"name": "Oil", "calories": 120, "protein": 0, "carbs": 0, "fat": 14},
+      {"name": "Chilli Sambar", "calories": 90, "protein": 2, "carbs": 12, "fat": 1},
+      {"name": "Chutney", "calories": 44, "protein": 0.5, "carbs": 6, "fat": 2.5},
+      {"name": "Chapathi", "calories": 264, "protein": 8, "carbs": 44, "fat": 3.6},
+      {"name": "Muttar Masala", "calories": 150, "protein": 6, "carbs": 18, "fat": 6},
+      {"name": "Tea / Coffee / Milk", "calories": 30, "protein": 1, "carbs": 5, "fat": 1},
+      {"name": "Boiled Egg", "calories": 155, "protein": 13, "carbs": 1.1, "fat": 10.6},
+      {"name": "Banana", "calories": 89, "protein": 1.1, "carbs": 22.8, "fat": 0.3}
+    ],
+    "lunch": [
+      {"name": "Dry Jamun / Bread Halwa", "calories": 250, "protein": 4, "carbs": 50, "fat": 8},
+      {"name": "Veg Biryani", "calories": 300, "protein": 6, "carbs": 45, "fat": 10},
+      {"name": "Mix Raitha", "calories": 80, "protein": 3, "carbs": 5, "fat": 5},
+      {"name": "Bisibelebath", "calories": 200, "protein": 6, "carbs": 35, "fat": 5},
+      {"name": "Curd Rice", "calories": 150, "protein": 4, "carbs": 25, "fat": 5},
+      {"name": "Steamed Rice", "calories": 130, "protein": 2, "carbs": 28, "fat": 0.5},
+      {"name": "Tomato Rasam", "calories": 20, "protein": 0.5, "carbs": 3, "fat": 0},
+      {"name": "Aloo Gobi Adaraki", "calories": 180, "protein": 4, "carbs": 20, "fat": 8},
+      {"name": "Moongdal Tadka", "calories": 120, "protein": 6, "carbs": 18, "fat": 3},
+      {"name": "Pickle", "calories": 15, "protein": 0, "carbs": 2, "fat": 1},
+      {"name": "Fryums", "calories": 50, "protein": 1, "carbs": 8, "fat": 2}
+    ],
+    "snacks": [
+      {"name": "Bonda / Vada", "calories": 180, "protein": 5, "carbs": 20, "fat": 8},
+      {"name": "Chutney", "calories": 44, "protein": 0.5, "carbs": 6, "fat": 2.5},
+      {"name": "Tea / Coffee", "calories": 30, "protein": 1, "carbs": 5, "fat": 1}
+    ],
+    "dinner": [
+      {"name": "Chole Bhature", "calories": 400, "protein": 15, "carbs": 50, "fat": 15},
+      {"name": "Steamed Rice", "calories": 130, "protein": 2, "carbs": 28, "fat": 0.5},
+      {"name": "Tomato Dal", "calories": 120, "protein": 6, "carbs": 18, "fat": 3},
+      {"name": "Samba Rava Upma", "calories": 200, "protein": 6, "carbs": 35, "fat": 6},
+      {"name": "Coconut Chutney", "calories": 44, "protein": 0.5, "carbs": 6, "fat": 2.5},
+      {"name": "Rasam", "calories": 20, "protein": 0.5, "carbs": 3, "fat": 0},
+      {"name": "Cabbage Poriyal", "calories": 100, "protein": 3, "carbs": 10, "fat": 5},
+      {"name": "Pickle", "calories": 15, "protein": 0, "carbs": 2, "fat": 1},
+      {"name": "Fryums", "calories": 50, "protein": 1, "carbs": 8, "fat": 2},
+      {"name": "Veg Salad", "calories": 40, "protein": 2, "carbs": 5, "fat": 0.5},
+      {"name": "Milk", "calories": 42, "protein": 3.4, "carbs": 5, "fat": 1},
+      {"name": "Chicken Gravy", "calories": 250, "protein": 20, "carbs": 5, "fat": 18}
+    ]
+  },
+  "saturday": {
+    "breakfast": [
+      {"name": "Bread", "calories": 266, "protein": 7.64, "carbs": 50.61, "fat": 3.29},
+      {"name": "Butter", "calories": 717, "protein": 0.85, "carbs": 0.06, "fat": 81},
+      {"name": "Jam", "calories": 278, "protein": 0.56, "carbs": 66.63, "fat": 0.14},
+      {"name": "Chappathi", "calories": 264, "protein": 8, "carbs": 44, "fat": 3.6},
+      {"name": "Veg Khurma", "calories": 150, "protein": 5, "carbs": 15, "fat": 8},
+      {"name": "Idiyapam (Lemon or Masala)", "calories": 120, "protein": 3, "carbs": 25, "fat": 2},
+      {"name": "Coconut Chutney", "calories": 44, "protein": 0.5, "carbs": 6, "fat": 2.5},
+      {"name": "Tea / Coffee / Milk", "calories": 30, "protein": 1, "carbs": 5, "fat": 1},
+      {"name": "Boiled Egg", "calories": 155, "protein": 13, "carbs": 1.1, "fat": 10.6}
+    ],
+    "lunch": [
+      {"name": "Poori", "calories": 296, "protein": 7.54, "carbs": 46.73, "fat": 9.43},
+      {"name": "Dal Aloo Masala", "calories": 180, "protein": 5, "carbs": 20, "fat": 8},
+      {"name": "Veg Pulao", "calories": 200, "protein": 4, "carbs": 40, "fat": 5},
+      {"name": "Steamed Rice", "calories": 130, "protein": 2, "carbs": 28, "fat": 0.5},
+      {"name": "Punjabi Dal Tadka", "calories": 120, "protein": 6, "carbs": 18, "fat": 3},
+      {"name": "Bhindi Do Pyaza", "calories": 120, "protein": 3, "carbs": 15, "fat": 5},
+      {"name": "Kiara Kuzhambu", "calories": 90, "protein": 2, "carbs": 10, "fat": 4},
+      {"name": "Kootu", "calories": 100, "protein": 3, "carbs": 15, "fat": 4},
+      {"name": "Jeera Rasam", "calories": 20, "protein": 0.5, "carbs": 3, "fat": 0},
+      {"name": "Pickle", "calories": 15, "protein": 0, "carbs": 2, "fat": 1},
+      {"name": "Special Fryums", "calories": 50, "protein": 1, "carbs": 8, "fat": 2},
+      {"name": "Butter Milk", "calories": 40, "protein": 2, "carbs": 3, "fat": 2}
+    ],
+    "snacks": [
+      {"name": "Cake / Brownie", "calories": 250, "protein": 3, "carbs": 35, "fat": 12},
+      {"name": "Tea / Coffee", "calories": 30, "protein": 1, "carbs": 5, "fat": 1}
+    ],
+    "dinner": [
+      {"name": "Sweet", "calories": 200, "protein": 3, "carbs": 40, "fat": 6},
+      {"name": "Malabar Paratha", "calories": 300, "protein": 6, "carbs": 40, "fat": 10},
+      {"name": "Meal Maker Curry", "calories": 180, "protein": 6, "carbs": 20, "fat": 8},
+      {"name": "Mix Vegetable Sabji", "calories": 150, "protein": 5, "carbs": 15, "fat": 8},
+      {"name": "Steamed Rice", "calories": 130, "protein": 2, "carbs": 28, "fat": 0.5},
+      {"name": "Dal Makhni", "calories": 150, "protein": 7, "carbs": 20, "fat": 6},
+      {"name": "Idly", "calories": 39, "protein": 1.2, "carbs": 8, "fat": 0.2},
+      {"name": "Idly Podi", "calories": 40, "protein": 1, "carbs": 8, "fat": 1},
+      {"name": "Oil", "calories": 120, "protein": 0, "carbs": 0, "fat": 14},
+      {"name": "Chutney", "calories": 44, "protein": 0.5, "carbs": 6, "fat": 2.5},
+      {"name": "Tiffen Sambar", "calories": 90, "protein": 2, "carbs": 12, "fat": 1},
+      {"name": "Rasam", "calories": 20, "protein": 0.5, "carbs": 3, "fat": 0},
+      {"name": "Pickle", "calories": 15, "protein": 0, "carbs": 2, "fat": 1},
+      {"name": "Fryums", "calories": 50, "protein": 1, "carbs": 8, "fat": 2},
+      {"name": "Veg Salad", "calories": 40, "protein": 2, "carbs": 5, "fat": 0.5},
+      {"name": "Milk", "calories": 42, "protein": 3.4, "carbs": 5, "fat": 1},
+      {"name": "Special Fruit", "calories": 60, "protein": 1, "carbs": 15, "fat": 0.5},
+      {"name": "Fish Gravy", "calories": 220, "protein": 20, "carbs": 5, "fat": 12}
+    ]
+  },
+  "sunday": {
+    "breakfast": [
+      {"name": "Bread", "calories": 266, "protein": 7.64, "carbs": 50.61, "fat": 3.29},
+      {"name": "Butter", "calories": 717, "protein": 0.85, "carbs": 0.06, "fat": 81},
+      {"name": "Jam", "calories": 278, "protein": 0.56, "carbs": 66.63, "fat": 0.14},
+      {"name": "Chole Poori", "calories": 400, "protein": 15, "carbs": 50, "fat": 15},
+      {"name": "Veg Upma", "calories": 150, "protein": 4, "carbs": 25, "fat": 5},
+      {"name": "Coconut Chutney", "calories": 44, "protein": 0.5, "carbs": 6, "fat": 2.5},
+      {"name": "Tea / Coffee / Milk", "calories": 30, "protein": 1, "carbs": 5, "fat": 1}
+    ],
+    "lunch": [
+      {"name": "Chappathi", "calories": 264, "protein": 8, "carbs": 44, "fat": 3.6},
+      {"name": "Chicken (Pepper / Kadai)", "calories": 250, "protein": 25, "carbs": 5, "fat": 15},
+      {"name": "Paneer Butter Masala / Kadai Paneer", "calories": 250, "protein": 12, "carbs": 10, "fat": 18},
+      {"name": "Dal Dhadka", "calories": 120, "protein": 6, "carbs": 18, "fat": 3},
+      {"name": "Mint Pulao", "calories": 200, "protein": 5, "carbs": 40, "fat": 5},
+      {"name": "Steamed Rice", "calories": 130, "protein": 2, "carbs": 28, "fat": 0.5},
+      {"name": "Garlic Rasam", "calories": 20, "protein": 0.5, "carbs": 3, "fat": 0},
+      {"name": "Poriyal", "calories": 100, "protein": 3, "carbs": 10, "fat": 5},
+      {"name": "Pickle", "calories": 15, "protein": 0, "carbs": 2, "fat": 1},
+      {"name": "Fryums", "calories": 50, "protein": 1, "carbs": 8, "fat": 2},
+      {"name": "Butter Milk", "calories": 40, "protein": 2, "carbs": 3, "fat": 2},
+      {"name": "Chicken Gravy", "calories": 250, "protein": 20, "carbs": 5, "fat": 18}
+    ],
+    "snacks": [
+      {"name": "Corn / Baji", "calories": 150, "protein": 4, "carbs": 30, "fat": 3},
+      {"name": "Chutney", "calories": 44, "protein": 0.5, "carbs": 6, "fat": 2.5},
+      {"name": "Tea / Coffee", "calories": 30, "protein": 1, "carbs": 5, "fat": 1}
+    ],
+    "dinner": [
+      {"name": "Variety Stuffing Paratha", "calories": 300, "protein": 6, "carbs": 40, "fat": 10},
+      {"name": "Curd", "calories": 60, "protein": 3, "carbs": 4, "fat": 3},
+      {"name": "Steamed Rice", "calories": 130, "protein": 2, "carbs": 28, "fat": 0.5},
+      {"name": "Hara Moong Dal Tadka", "calories": 120, "protein": 6, "carbs": 18, "fat": 3},
+      {"name": "Kalibamba Sambar", "calories": 90, "protein": 2, "carbs": 12, "fat": 1},
+      {"name": "Poriyal", "calories": 100, "protein": 3, "carbs": 10, "fat": 5},
+      {"name": "Rasam", "calories": 20, "protein": 0.5, "carbs": 3, "fat": 0},
+      {"name": "Pickle", "calories": 15, "protein": 0, "carbs": 2, "fat": 1},
+      {"name": "Fryums", "calories": 50, "protein": 1, "carbs": 8, "fat": 2},
+      {"name": "Veg Salad", "calories": 40, "protein": 2, "carbs": 5, "fat": 0.5},
+      {"name": "Milk", "calories": 42, "protein": 3.4, "carbs": 5, "fat": 1},
+      {"name": "Ice Cream", "calories": 207, "protein": 4, "carbs": 24, "fat": 11},
+      {"name": "Chicken Gravy", "calories": 250, "protein": 20, "carbs": 5, "fat": 18}
+    ]
+  }
+}
